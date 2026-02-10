@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Réseaux | BF-Aide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="navbar">
+        <a href="index.html" class="brand">BF-<span>Aide</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="reseaux.html" class="active">Réseaux</a>
+            <a href="offres.html">Offres</a>
+            <a href="login.html">Connexion</a>
+            <a href="signup.html" style="color:yellow;">Inscription</a>
+        </nav>
+    </div>
+</header>
+
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <h1 style="margin-bottom:0.5rem;">Annuaire des Travailleurs</h1>
+    <p style="color:var(--gray); margin-bottom:1.5rem;">
+        Parcourez tous les travailleurs qualifiés disponibles sur la plateforme.
+        Utilisez les filtres pour affiner votre recherche.
+    </p>
+
+
+    <!-- FILTRES -->
+    <div class="worker-card" style="margin-bottom:1.5rem;">
+        <h3 style="margin-bottom:1rem;">Filtres</h3>
+
+        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            
+            <!-- Filtres métiers -->
+            <div style="flex:1; min-width:200px;">
+                <label>Métier</label>
+                <select id="filter-metier">
+                    <option value="">Tous</option>
+                    <option value="Électricien">Électricien</option>
+                    <option value="Plombier">Plombier</option>
+                    <option value="Maçon">Maçon</option>
+                    <option value="Mécanicien">Mécanicien</option>
+                    <option value="Menuisier">Menuisier</option>
+                    <option value="Soudeur">Soudeur</option>
+                    <option value="Technicien Réseaux">Technicien Réseaux</option>
+                    <option value="Chauffeur">Chauffeur</option>
+                </select>
+            </div>
+
+            <!-- Filtres ville -->
+            <div style="flex:1; min-width:200px;">
+                <label>Ville</label>
+                <select id="filter-ville">
+                    <option value="">Toutes</option>
+                    <option value="Ouagadougou">Ouagadougou</option>
+                    <option value="Bobo-Dioulasso">Bobo-Dioulasso</option>
+                </select>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- LISTE DES TRAVAILLEURS -->
+    <div id="reseaux-list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Offres d'emploi | BF-Aide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="navbar">
+        <a href="index.html" class="brand">BF-<span>Aide</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="reseaux.html">Réseaux</a>
+            <a href="offres.html" class="active">Offres</a>
+            <a href="login.html">Connexion</a>
+            <a href="signup.html" style="color:yellow;">Inscription</a>
+        </nav>
+    </div>
+</header>
+
+
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <h1 style="margin-bottom:0.7rem;">Offres d’emploi 🔍</h1>
+    <p style="color:var(--gray); margin-bottom:1.5rem;">
+        Découvrez les offres publiées par les entreprises et particuliers au Burkina Faso.
+    </p>
+
+
+    <!-- FILTRES -->
+    <div class="worker-card" style="margin-bottom:1.5rem;">
+        <h3 style="margin-bottom:1rem;">Filtres</h3>
+
+        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            
+            <!-- Filtres ville -->
+            <div style="flex:1; min-width:200px;">
+                <label>Ville</label>
+                <select id="offre-ville">
+                    <option value="">Toutes</option>
+                    <option value="Ouagadougou">Ouagadougou</option>
+                    <option value="Bobo-Dioulasso">Bobo-Dioulasso</option>
+                </select>
+            </div>
+
+            <!-- Filtres type -->
+            <div style="flex:1; min-width:200px;">
+                <label>Type d'offre</label>
+                <select id="offre-type">
+                    <option value="">Tous</option>
+                    <option value="CDI">CDI</option>
+                    <option value="CDD">CDD</option>
+                    <option value="Mission">Mission</option>
+                    <option value="Temps partiel">Temps partiel</option>
+                </select>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- LISTE DES OFFRES -->
+    <div id="offres-list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

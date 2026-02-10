@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>BF-Aide | Trouvez un travailleur au Burkina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="navbar">
+        <a href="index.html" class="brand">BF-<span>Aide</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="reseaux.html">Réseaux</a>
+            <a href="offres.html">Offres</a>
+            <a href="login.html">Connexion</a>
+            <a href="signup.html" style="color:yellow;">Inscription</a>
+        </nav>
+    </div>
+</header>
+
+
+<!-- MAIN -->
+<div class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <!-- TEXTE GAUCHE -->
+        <div class="hero-text">
+            <h1>Trouvez un <span>travailleur qualifié</span> rapidement au Burkina Faso 🇧🇫</h1>
+            <p>
+                Besoin d’un plombier, d’un électricien, d’un mécanicien ou d’un menuisier ?
+                Notre plateforme vous permet de trouver facilement un professionnel dans votre ville
+                et même dans votre secteur.
+            </p>
+        </div>
+
+        <!-- RECHERCHE DROITE -->
+        <div class="hero-search">
+            <h3 style="margin-bottom:0.6rem;">Recherche rapide</h3>
+
+            <div class="search-box">
+                <input id="search-input" placeholder="Ex : Plombier Ouagadougou secteur 19">
+                <button class="btn btn-red" onclick="searchWorker()">Rechercher</button>
+            </div>
+
+            <p style="font-size:0.85rem; margin-top:0.5rem; color:var(--gray);">
+                Entrez le métier + la ville + le secteur pour un meilleur résultat.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- CATEGORIES DE MÉTIERS -->
+    <section class="categories">
+        <h2 style="margin-bottom:1rem;">Métiers les plus recherchés</h2>
+
+        <div class="categories-grid">
+
+            <a href="metiers/electriciens.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/electricity.png">
+                <h3>Électricien</h3>
+            </a>
+
+            <a href="metiers/plombiers.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/plumbing.png">
+                <h3>Plombier</h3>
+            </a>
+
+            <a href="metiers/macons.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/brick.png">
+                <h3>Maçon</h3>
+            </a>
+
+            <a href="metiers/mecaniciens.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/maintenance.png">
+                <h3>Mécanicien</h3>
+            </a>
+
+            <a href="metiers/menuisiers.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/wood.png">
+                <h3>Menuisier</h3>
+            </a>
+
+            <a href="metiers/soudeurs.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/welder.png">
+                <h3>Soudeur</h3>
+            </a>
+
+            <a href="metiers/techniciens.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/computer-support.png">
+                <h3>Technicien Réseaux</h3>
+            </a>
+
+            <a href="metiers/chauffeurs.html" class="category-item">
+                <img src="https://img.icons8.com/ios-filled/50/steering-wheel.png">
+                <h3>Chauffeur</h3>
+            </a>
+
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
